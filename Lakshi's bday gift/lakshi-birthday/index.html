@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9dce8">
+  <meta name="description" content="A little birthday surprise for Lakshi.">
+  <title>Happy Birthday, Lakshi!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="screen welcome-screen is-active" id="welcome-screen" aria-labelledby="welcome-title">
+      <div class="ambient-glow" aria-hidden="true"></div>
+      <div class="sparkles" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>·</span><span>✧</span><span>✦</span>
+      </div>
+      <div class="floating-hearts" aria-hidden="true">
+        <span>♡</span><span>♡</span><span>♡</span>
+      </div>
+      <div class="welcome-content">
+        <p class="eyebrow">Today is all about you</p>
+        <h1 id="welcome-title">Happy Birthday,<br><span>Lakshi!</span></h1>
+        <p class="welcome-message">A little surprise for someone special.</p>
+        <button class="primary-button open-surprise" id="open-surprise" type="button">
+          Open your surprise <span aria-hidden="true">✨</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen gift-screen" id="gift-screen" aria-labelledby="gift-title">
+      <div class="screen-copy">
+        <p class="eyebrow">A birthday package, with love</p>
+        <h2 id="gift-title">A little present for you</h2>
+        <p>Because I couldn't give you one in person.</p>
+      </div>
+      <button class="gift" id="gift" type="button" aria-label="Open the birthday present">
+        <span class="gift-shadow" aria-hidden="true"></span>
+        <span class="gift-lid" aria-hidden="true">
+          <span class="lid-ribbon"></span>
+          <span class="bow bow-left"></span>
+          <span class="bow bow-right"></span>
+          <span class="bow-knot"></span>
+        </span>
+        <span class="gift-box" aria-hidden="true">
+          <span class="box-ribbon"></span>
+          <span class="box-shine"></span>
+          <span class="box-tie"></span>
+        </span>
+        <span class="gift-glow" aria-hidden="true"></span>
+        <span class="gift-envelope" aria-hidden="true">♡</span>
+      </button>
+      <p class="tap-hint">Tap the present to open it <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="screen envelope-screen" id="envelope-screen" aria-labelledby="envelope-title">
+      <div class="screen-copy">
+        <p class="eyebrow">Something is waiting inside</p>
+        <h2 id="envelope-title">A letter, just for you</h2>
+      </div>
+      <button class="envelope" id="envelope" type="button" aria-label="Open Lakshi's birthday letter">
+        <span class="envelope-paper" aria-hidden="true">
+          <span class="paper-lines"></span>
+        </span>
+        <span class="envelope-back" aria-hidden="true"></span>
+        <span class="envelope-front" aria-hidden="true"></span>
+        <span class="envelope-flap" aria-hidden="true"></span>
+        <span class="wax-seal" aria-hidden="true">♡</span>
+        <span class="envelope-address">For Lakshi ♡</span>
+      </button>
+      <p class="tap-hint">Tap the envelope <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="screen letter-screen" id="letter-screen" aria-labelledby="letter-title">
+      <article class="letter" aria-describedby="letter-instruction">
+        <div class="letter-top" aria-hidden="true">♡</div>
+        <p class="letter-instruction" id="letter-instruction">A personal note, written from the heart</p>
+
+        <!--
+          EDIT YOUR LETTER HERE.
+          Replace the placeholder paragraphs below with your own message.
+          You can add unlimited paragraphs: copy a <p class="letter-paragraph">...</p>
+          block and replace the text. Keep text inside the tags; HTML will wrap it
+          automatically. Photograph blocks can stay between paragraphs.
+          To change the signature, edit the two text lines in .signature.
+        -->
+        <h2 id="letter-title">Dear Lakshi,</h2>
+        <div class="letter-body">
+          <p class="letter-paragraph">Even though I couldn't make it there, and maybe won't be able to for the next few upcoming birthdays, I wanted to tell you how important and essential a person you are in my life.</p>
+
+          <p class="letter-paragraph">Agar ye V3 van/bus wtv ka kamal na hota, toh shayad hum kabhi dost hi nahi bante. Thanks to you, school se ghar jaana kabhi boring nahi hua. And thanks for becoming the person you are in my life now.</p>
+
+          <figure class="polaroid polaroid-left" data-photo-slot="photo1">
+            <div class="photo-placeholder" aria-label="Photo 1 placeholder">
+              <span>Memories go here ♡</span>
+            </div>
+            <img src="assets/photos/photo1.jpg" alt="A favourite memory with Lakshi" loading="lazy">
+            <figcaption>A favourite memory ♡</figcaption>
+          </figure>
+
+          <p class="letter-paragraph">Jab nayi-nayi aayi thi, toh mere khaas dost nahi the. I was also sort of depressed, idk. Padhai mein na achhe marks aa rahe the, na hi kuch karne ka mann karta tha. Thanks to the three of you, I got out of that slump, sort of, and finally started socialising again.</p>
+
+          <p class="letter-paragraph">Pehli baar nahi tha jab maine school badla tha, and frankly speaking, har school mein koi na koi best friend bana tha. Not that those people were bad or anything, but you three have set the standard so high now ki ab aur dost banane ka mann hi nahi karta. You three are people I'm sticking with for the rest of my life, btw.</p>
+
+          <figure class="polaroid polaroid-right" data-photo-slot="photo2">
+            <div class="photo-placeholder" aria-label="Photo 2 placeholder">
+              <span>Memories go here ♡</span>
+            </div>
+            <img src="assets/photos/photo2.jpg" alt="Another lovely memory with Lakshi" loading="lazy">
+            <figcaption>More memories to make ♡</figcaption>
+          </figure>
+
+          <p class="letter-paragraph">And as I said, you guys weren't my FIRST best friends, but my first BEST friends. And somewhere along the way, that best friend became behen, and now I have four behenas.</p>
+
+          <!--
+            MOVE THIS ENTIRE VIDEO MEMORY BLOCK wherever you want it in the letter.
+            Edit the figcaption text below to change the caption.
+          -->
+          <figure class="memory-video">
+            <span class="memory-heart" aria-hidden="true">♡</span>
+            <div class="memory-video-shell">
+              <video id="memory-video" controls playsinline preload="metadata">
+                <source src="assets/videos/our-memory-compatible-vp8.webm" type="video/webm">
+                <source src="assets/videos/our-memory.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+              </video>
+              <div class="video-placeholder" aria-label="Video memory placeholder">
+                <span aria-hidden="true">♡</span>
+                <strong>A memory is waiting here</strong>
+                <small>Add our-memory.mp4 to the videos folder</small>
+              </div>
+            </div>
+            <figcaption>A little memory I wanted you to keep ♡</figcaption>
+          </figure>
+
+          <figure class="polaroid polaroid-wide" data-photo-slot="photo3">
+            <div class="photo-placeholder" aria-label="Photo 3 placeholder">
+              <span>Memories go here ♡</span>
+            </div>
+            <img src="assets/photos/photo3.jpg" alt="A treasured moment with Lakshi" loading="lazy">
+            <figcaption>One for keeps ♡</figcaption>
+          </figure>
+
+          <p class="letter-paragraph">I wish you a very happy birthday! I'm really sad that I couldn't make it there, but just know that I'll be cheering you on from wherever I am, at every point in your life. You can share everything with me.</p>
+
+          <figure class="polaroid polaroid-left" data-photo-slot="photo4">
+            <div class="photo-placeholder" aria-label="Photo 4 placeholder">
+              <span>Memories go here ♡</span>
+            </div>
+            <img src="assets/photos/photo4.jpg" alt="A joyful moment shared with Lakshi" loading="lazy">
+            <figcaption>Us, always ♡</figcaption>
+          </figure>
+
+          <p class="letter-paragraph">Loveee youuu yawrrrr!!</p>
+
+          <p class="signature"><span>Anya</span></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="music-control" id="music-control" aria-live="polite" hidden>
+    <button id="music-toggle" type="button" aria-label="Pause birthday music" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span class="music-label">Music on</span>
+    </button>
+  </div>
+
+  <audio id="birthday-music" src="assets/music/10 Sunshine, Lollipops and Rainbows (Single).mp3" loop preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
